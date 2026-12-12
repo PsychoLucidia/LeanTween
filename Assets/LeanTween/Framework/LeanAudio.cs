@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 using System.Collections.Generic;
 
 public class LeanAudioStream {
@@ -33,7 +34,8 @@ public class LeanAudioStream {
 * @class LeanAudio
 * @constructor
 */
-public class LeanAudio : object {
+[AutoStaticsCleanup]
+public partial class LeanAudio : object {
 
 	public static float MIN_FREQEUNCY_PERIOD = 0.000115f;
 	public static int PROCESSING_ITERATIONS_MAX = 50000;

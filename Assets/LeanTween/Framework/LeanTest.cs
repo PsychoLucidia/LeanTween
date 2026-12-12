@@ -1,4 +1,5 @@
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 using System.Collections;
 
 public class LeanTester : MonoBehaviour {
@@ -23,7 +24,8 @@ public class LeanTester : MonoBehaviour {
 	#endif
 }
 
-public class LeanTest : object {
+[AutoStaticsCleanup]
+public partial class LeanTest : object {
 	public static int expected = 0;
 	private static int tests = 0;
 	private static int passes = 0;
@@ -120,4 +122,4 @@ public class LeanTest : object {
 		Debug.Log(formatB("Final Report:")+" _____________________ PASSED: "+formatBC(""+passes,"green")+" FAILED: "+failedStr+" ");
 	}
 }
-	
+	

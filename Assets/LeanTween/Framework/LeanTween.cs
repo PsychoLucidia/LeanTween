@@ -142,6 +142,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 * @property {integer} punch
 */
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 using System;
 using System.Collections.Generic;
 
@@ -241,7 +242,8 @@ public enum LeanProp
 * @class LeanTween
 */
 
-public class LeanTween : MonoBehaviour {
+[AutoStaticsCleanup]
+public partial class LeanTween : MonoBehaviour {
 
     public static bool throwErrors = true;
     public static float tau = Mathf.PI*2.0f; 
@@ -264,6 +266,7 @@ public class LeanTween : MonoBehaviour {
     private static float previousRealTime;
     #endif
     public static float dtActual;
+    [NoAutoStaticsCleanup]
     private static uint global_counter = 0;
     private static int i;
     private static int j;
@@ -3189,7 +3192,8 @@ public class LTBezierPath {
 * Vector3 pt = ltSpline.point( 0.6f ); // retrieve a point along the path
 */
 [System.Serializable]
-public class LTSpline {
+[AutoStaticsCleanup]
+public partial class LTSpline {
     public static int DISTANCE_COUNT = 3; // increase for a more accurate constant speed
     public static int SUBLINE_COUNT = 20; // increase for a more accurate smoothing of the curves into lines
 
@@ -3641,7 +3645,8 @@ public class LTSpline {
 */
 
 [System.Serializable]
-public class LTRect : System.Object{
+[AutoStaticsCleanup]
+public partial class LTRect : System.Object{
     /**
     * Pass this value to the GUI Methods
     * 
@@ -3873,7 +3878,8 @@ public class LTEvent {
     }
 }
 
-public class LTGUI {
+[AutoStaticsCleanup]
+public partial class LTGUI {
     public static int RECT_LEVELS = 5;
     public static int RECTS_PER_LEVEL = 10;
     public static int BUTTONS_MAX = 24;
@@ -3886,6 +3892,7 @@ public class LTGUI {
     private static LTRect r;
     private static Color color = Color.white;
     private static bool isGUIEnabled = false;
+    [NoAutoStaticsCleanup]
     private static int global_counter = 0;
 
     public enum Element_Type{

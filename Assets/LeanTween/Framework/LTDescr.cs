@@ -1,6 +1,7 @@
 //namespace DentedPixel{
 using System;
 using UnityEngine;
+using Unity.Scripting.LifecycleManagement;
 
 /**
 * Internal Representation of a Tween<br>
@@ -30,7 +31,8 @@ using UnityEngine;
 * @class LTDescr
 * @constructor
 */
-public class LTDescr
+[AutoStaticsCleanup]
+public partial class LTDescr
 {
 	public bool toggle;
 	public bool useEstimatedTime;
