@@ -8,3 +8,5 @@ LeanTween is an efficient tweening engine for the Unity 3d engine
 Documentation can be found here: http://dentedpixel.com/LeanTweenDocumentation/classes/LeanTween.html
 
 Examples here: https://github.com/dentedpixel/LeanTween/archive/master.zip
+
+This fork is meant to accommodate with the new Unity Lifecycle introduced in Unity 6.5.
